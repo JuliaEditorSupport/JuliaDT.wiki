@@ -15,6 +15,9 @@
 [[images/eclipse plugins list (post-installation).png]]
 
 ## Interpreter Integration
+
+> Assumes the [Julia interpreter](http://julialang.org/downloads/) is pre-installed
+
 1. In Eclipse select Preferences > Julia > Interpreters
 2. Click the **Add...**
 3. Click the **Browse...**
@@ -31,4 +34,3 @@
 | Linux    |`tbc`|
 > Once selected, the interpreter executable path should appear as follows ...
 [[images/interpreter integration.png]]
-
