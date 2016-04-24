@@ -10,3 +10,6 @@
 8. Click **Next**, review and accept licenses
 9. Click **Finish**
 10. Click **Restart**
+
+> Julia Development Tools should appear in the list of installed plugins ...
+[[images/eclipse plugins list (post-installation).png]]
