@@ -15,7 +15,7 @@
 [[images/eclipse plugins list (post-installation).png]]
 
 ## Interpreter Integration
-1. In Eclipse Preferences > Julia > Interpreters
+1. In Eclipse select Preferences > Julia > Interpreters
 2. Click the **Add...**
 3. Click the **Browse...**
 4. Select the interpreter executable
