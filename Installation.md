@@ -25,7 +25,7 @@
 > Executable path is OS-dependent
 
 | Operating System| Sample Path|
-| ------------- |:-------------:|
+| ------------- |-------------|
 | OSX      |`/Applications/Julia-0.4.5.app/Contents/Resources/julia/bin/julia`  |
 | Windows  |`tbc`|
 | Linux    |`tbc`|
