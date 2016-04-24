@@ -1,7 +1,5 @@
 > [Wiki](Home) ▸ **References**
 
-## References
-
 1. [dltk](https://wiki.eclipse.org/DLTK)
 2. [dltk.ruby](https://github.com/eclipse/dltk.ruby)
 3. [dltk.javascrpt](https://github.com/eclipse/dltk.javascript)
