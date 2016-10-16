@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **Installation**
 
 ## Eclipse Plugin
-1. Download the **[JuliaDT plugin](https://github.com/JuliaComputing/JuliaDT/files/216787/com.juliacomputing.jldt.eclipse.repository-0.0.2-SNAPSHOT.zip)** for Eclipse 4.5
+1. Download the **[JuliaDT plugin](https://github.com/JuliaComputing/JuliaDT/releases/download/untagged-a737099f18c692a714e3/com.juliacomputing.jldt.eclipse.repository-0.0.3-SNAPSHOT.zip)** for Eclipse
 2. In Eclipse, select **Help > Install New Software...**
 3. Click the **Add...**
 4. Click **Archive** and select the zip file.
